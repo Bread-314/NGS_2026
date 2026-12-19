@@ -94,5 +94,6 @@
 
 ## Источники
 [Сырые данные](https://www.ebi.ac.uk/ena/browser/view/SRP033351)  
-[Статья Himes et al., 2014](https://doi.org/10.1371/journal.pone.0099625](https://doi.org/10.1371/journal.pone.0099625)
+[Статья Himes et al., 2014](https://doi.org/10.1371/journal.pone.0099625)
+
 
